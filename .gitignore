@@ -1,0 +1,4 @@
+_brief/
+SKILL_PRIVATE_NOTES.md
+__pycache__/
+*.pyc

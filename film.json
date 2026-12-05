@@ -1,0 +1,12 @@
+{
+  "fps": 24,
+  "resolution": {"width": 1920, "height": 1080},
+  "total_frames": 480,
+  "shots": [
+    {"name": "1", "start": 1, "end": 96, "weight": 0.9},
+    {"name": "2", "start": 97, "end": 168, "weight": 1.0},
+    {"name": "3", "start": 169, "end": 276, "weight": 1.25},
+    {"name": "4", "start": 277, "end": 384, "weight": 1.2},
+    {"name": "5", "start": 385, "end": 480, "weight": 0.9}
+  ]
+}
