@@ -2,6 +2,13 @@
 
 A Claude skill that turns one idea into a 3D animated short made entirely in Blender Python code, with no AI video generator.
 
+## Install and connect
+
+1. Install [Blender 5.2](https://www.blender.org/download/).
+2. Copy this folder to your Claude skills folder: Windows `%USERPROFILE%\.claude\skills\code-animation-film`; Mac `~/.claude/skills/code-animation-film`. You can also use `SKILL.md` directly.
+3. Follow [SKILL.md Step 0](SKILL.md#step-0-connect-claude-to-blender), then register Blender MCP: `claude mcp add blender -s user -- uvx --python 3.12 mcp-for-blender`.
+4. Quick test: call `get_addon_status`, then `get_scene_info` through Blender MCP, or run `blender -b --factory-startup --python scripts/check_blender_connection.py`.
+
 ## The film
 
 ![FIRST RAIN preview](media/FIRST_RAIN_v3_loop_preview.gif)
@@ -100,6 +107,8 @@ film.json
 requirements.txt
 LICENSE
 ```
+
+See the [FIRST RAIN source and rebuild guide](examples/first-rain/README.md).
 
 ## Credits
 

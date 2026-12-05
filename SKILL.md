@@ -5,6 +5,38 @@ description: Turn one idea into a stylised 3D animated short with Blender Python
 
 # Code animation film
 
+## Step 0: connect Claude to Blender
+
+### Install
+
+1. Install `uv` using the [uv installation guide](https://docs.astral.sh/uv/).
+2. Register the MCP server: `claude mcp add blender -s user -- uvx --python 3.12 mcp-for-blender`
+   The command is the same on Windows and Mac; only the Blender application path differs.
+
+### Blender side
+
+Install the `mcp-for-blender` add-on for Blender 5.2 as described in its [README](https://pypi.org/project/mcp-for-blender/), enable it, open its panel, and start the connection. Confirm the add-on file and installation steps from that README; its exact file name has not been verified here. This is a manual check the user does once.
+
+### Test
+
+1. In Claude, call `get_addon_status`; expect Blender 5.2 and the add-on loaded.
+2. Call `get_scene_info`; expect a scene response.
+3. If either call fails, stop and report the failure. Do not build.
+
+### Fallback when MCP is not available
+
+- Option A, headless check: `blender -b --factory-startup --python scripts/check_blender_connection.py`
+- Option B, file bridge: start Blender with `blender --factory-startup --python scripts/bridge.py`, drop numbered `.py` files into `bridge/inbox/`, then read `bridge/log.txt` for `OK` / `FAIL` lines. The file bridge runs Blender's GUI on the main thread.
+
+### Paths
+
+| Platform | Blender 5.2 executable | Add-on folder |
+| --- | --- | --- |
+| Windows | `C:\Program Files\Blender Foundation\Blender 5.2\blender.exe` | `%APPDATA%\Blender Foundation\Blender\5.2\scripts\addons` |
+| Mac | `/Applications/Blender.app/Contents/MacOS/Blender` | `~/Library/Application Support/Blender/5.2/scripts/addons` |
+
+A new film's first build happens only after Step 0's Test passes.
+
 ## One-shot starter
 
 The user supplies the idea, desired length, and render budget. A reference image is optional:
