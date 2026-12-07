@@ -13,7 +13,7 @@ A Claude skill that turns one idea into a 3D animated short made entirely in Ble
 
 ![FIRST RAIN preview](media/FIRST_RAIN_v3_loop_preview.gif)
 
-[Watch the full 20 s film with sound](media/FIRST_RAIN_v3_preview_720p.mp4) · [Watch the YouTube Short](https://youtube.com/shorts/Huvo1QdGOi0)
+[Watch the full 20 s film with sound](media/FIRST_RAIN_v3_preview_720p.mp4) · [Full film on YouTube](https://youtu.be/VTrayWlE5Qs) · [YouTube Short](https://youtube.com/shorts/Huvo1QdGOi0) · [How it was made (blog)](https://joodframe.com/blog/first-rain-code-short) · [joodframe.com](https://joodframe.com)
 
 | 0:03 | 0:09 |
 |---|---|
@@ -101,7 +101,8 @@ The same grey preview was given to Google Flow Omni and Seedance on Higgsfield, 
 ```text
 SKILL.md
 scripts/
-examples/first_rain/
+examples/first_rain/   film facts (FACTS.md, film.json)
+examples/first-rain/   full source + rebuild guide
 media/
 film.json
 requirements.txt
